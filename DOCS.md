@@ -5,8 +5,8 @@
 - Build: universal graffiti styles website — shell plus complete typed database (verified)
 - Stack: Turborepo · Expo web (Metro) · Hono API · `@graffiti/data`
 - Design: Scandinavian neutral system, Inter, monochrome chrome
-- Live: https://stussysenik.github.io/ (GitHub Pages, built from `apps/web/dist`)
-- Next gate: none — dataset, API, shell, specimens, deployment, and both viewports verified
+- Live: https://graffiti-styles-library.vercel.app/ (Vercel, `pnpm build` → `apps/web/dist`)
+- Next gate: none — dataset, API, shell, specimens, Vercel deploy, and both viewports verified
 
 ## Tasks
 
@@ -20,3 +20,4 @@
 - 2026-11-29 — image path in dataset, thumbnails, detail specimen, grid gallery [x]
 - 2026-11-29 — verified specimen load, grid navigation, and port release [x]
 - 2026-11-29 — GitHub Pages deploy + `.nojekyll` + public-host API guard [x]
+- 2026-11-29 — Vercel deploy, alias, and public-URL Playwright check [x]

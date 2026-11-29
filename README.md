@@ -2,7 +2,7 @@
 
 A universal, centralized reference library for graffiti lettering. Six categories, twenty-two styles, seven archives, and a typed brush-preset dataset in one place.
 
-Live: https://stussysenik.github.io/
+Live: https://graffiti-styles-library.vercel.app/
 
 ## Structure
 

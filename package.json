@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "packageManager": "pnpm@10.33.0",
+  "engines": { "node": "24.x" },
   "scripts": {
     "dev": "turbo run dev",
     "dev:web": "pnpm --filter @graffiti/web dev",
