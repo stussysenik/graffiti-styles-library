@@ -1,0 +1,26 @@
+{
+  "name": "@graffiti/web",
+  "version": "1.0.0",
+  "private": true,
+  "main": "index.js",
+  "scripts": {
+    "dev": "expo start --web --port 8081",
+    "build": "expo export --platform web",
+    "start": "expo start --web --port 8081",
+    "typecheck": "tsc --noEmit -p tsconfig.json"
+  },
+  "dependencies": {
+    "@expo/metro-runtime": "~58.0.17",
+    "@graffiti/data": "workspace:*",
+    "expo": "~58.1.0",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "react-native": "0.88.1",
+    "react-native-web": "~0.21.4"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.0",
+    "opentype.js": "^2.0.0",
+    "typescript": "~6.0.3"
+  }
+}

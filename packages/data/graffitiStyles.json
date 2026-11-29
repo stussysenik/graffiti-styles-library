@@ -1,0 +1,971 @@
+{
+  "version": "1.0.0",
+  "categories": [
+    {
+      "id": "tag",
+      "index": 1,
+      "name": "Tags & handstyles",
+      "tagline": "The signature at speed",
+      "description": "The foundation of graffiti: a personal mark written in one pass with marker, mop, or spray. Speed and rhythm define the hand.",
+      "speed": 5,
+      "complexity": 1
+    },
+    {
+      "id": "throwup",
+      "index": 2,
+      "name": "Throw-ups & quick hits",
+      "tagline": "Two colors, under two minutes",
+      "description": "Built for volume and velocity. One fill and one outline cover maximum wall with minimum time.",
+      "speed": 4,
+      "complexity": 2
+    },
+    {
+      "id": "straight",
+      "index": 3,
+      "name": "Straight letters & blockbusters",
+      "tagline": "Legibility at scale",
+      "description": "Structured, readable lettering that proves command of bar, proportion, and edge. Scale is the point.",
+      "speed": 2,
+      "complexity": 3
+    },
+    {
+      "id": "wildstyle",
+      "index": 4,
+      "name": "Wildstyle & complex pieces",
+      "tagline": "Letters as puzzle",
+      "description": "Interlocking structures that bend, arrow, and camouflage. Mastery is measured by how much information survives the chaos.",
+      "speed": 1,
+      "complexity": 5
+    },
+    {
+      "id": "threeD",
+      "index": 5,
+      "name": "3D & dimensional styles",
+      "tagline": "Form without outline",
+      "description": "Light, shadow, and perspective replace the black outline. Letters become objects with weight and depth.",
+      "speed": 1,
+      "complexity": 5
+    },
+    {
+      "id": "hybrid",
+      "index": 6,
+      "name": "Street art & hybrid styles",
+      "tagline": "Borrowed vocabularies",
+      "description": "Lettering crossbred with calligraphy, caricature, and paste-up. Rules are borrowed to be broken.",
+      "speed": 3,
+      "complexity": 3
+    }
+  ],
+  "styles": [
+    {
+      "id": "classic-handstyle",
+      "image": "/art/classic-handstyle.svg",
+      "name": "Classic handstyle",
+      "category": "tag",
+      "difficulty": 2,
+      "origin": "Global / writer signature",
+      "era": "1970s–present",
+      "description": "A writer's personal calligraphic signature, learned through muscle memory rather than design. Rhythm, flare, and a clean letter flow separate a hand from a scribble.",
+      "keyTraits": [
+        "Single-line signature",
+        "Muscle-memory flow",
+        "Tip flare",
+        "Regional rhythm"
+      ],
+      "anatomy": [
+        "baseline",
+        "flare",
+        "connection"
+      ],
+      "palette": [
+        "#111111",
+        "#3A3A3A",
+        "#7A7A7A"
+      ],
+      "recommendedCap": {
+        "type": "chisel",
+        "sprayRadius": 4,
+        "dripFactor": 0.1,
+        "opacity": 0.95
+      },
+      "archiveRefs": [
+        "handstyler",
+        "graffitipedia"
+      ]
+    },
+    {
+      "id": "philly-wickets",
+      "image": "/art/philly-wickets.svg",
+      "name": "Philly wickets",
+      "category": "tag",
+      "difficulty": 3,
+      "origin": "Philadelphia, USA",
+      "era": "1990s–present",
+      "description": "Tall, stretched letters with sharp loops and aggressive vertical flicks. To an outsider the result reads like an abstract barcode; to a writer it is a strict, legible system.",
+      "keyTraits": [
+        "Vertical stretch",
+        "Sharp loops",
+        "Aggressive flicks",
+        "Barcode density"
+      ],
+      "anatomy": [
+        "loop",
+        "flick",
+        "stem"
+      ],
+      "palette": [
+        "#111111",
+        "#2E2E2E",
+        "#6B6B6B"
+      ],
+      "recommendedCap": {
+        "type": "chisel",
+        "sprayRadius": 4,
+        "dripFactor": 0.1,
+        "opacity": 0.95
+      },
+      "archiveRefs": [
+        "handstyler",
+        "art-crimes"
+      ]
+    },
+    {
+      "id": "pixacao",
+      "image": "/art/pixacao.svg",
+      "name": "Pixação",
+      "category": "tag",
+      "difficulty": 4,
+      "origin": "São Paulo, Brazil",
+      "era": "1980s–present",
+      "description": "Cryptic, angular vertical lettering painted high on building facades with small rollers. Its runic forms are built to be unreadable to the public and unmistakable to peers.",
+      "keyTraits": [
+        "Runic verticality",
+        "Angular forms",
+        "High placement",
+        "Roller application"
+      ],
+      "anatomy": [
+        "root",
+        "spike",
+        "column"
+      ],
+      "palette": [
+        "#111111",
+        "#1F1F1F",
+        "#5C5C5C"
+      ],
+      "recommendedCap": {
+        "type": "skinny",
+        "sprayRadius": 3,
+        "dripFactor": 0.05,
+        "opacity": 0.9
+      },
+      "archiveRefs": [
+        "dutch-graffiti-library",
+        "grafflibrary"
+      ]
+    },
+    {
+      "id": "bus-flow",
+      "image": "/art/bus-flow.svg",
+      "name": "Bus flow / moniker",
+      "category": "tag",
+      "difficulty": 2,
+      "origin": "Transit systems, global",
+      "era": "1970s–present",
+      "description": "Quick, flowing tags drawn on bus and train interiors with solid paint sticks or chisel markers. The moniker is optimized for repetition on small, smooth surfaces.",
+      "keyTraits": [
+        "Transit interior",
+        "Solid stick",
+        "Continuous flow",
+        "Repeatable"
+      ],
+      "anatomy": [
+        "swash",
+        "tie",
+        "baseline"
+      ],
+      "palette": [
+        "#111111",
+        "#454545",
+        "#8A8A8A"
+      ],
+      "recommendedCap": {
+        "type": "chisel",
+        "sprayRadius": 4,
+        "dripFactor": 0.15,
+        "opacity": 0.9
+      },
+      "archiveRefs": [
+        "handstyler",
+        "art-crimes"
+      ]
+    },
+    {
+      "id": "bubble-letters",
+      "image": "/art/bubble-letters.svg",
+      "name": "Bubble letters",
+      "category": "throwup",
+      "difficulty": 2,
+      "origin": "New York, USA",
+      "era": "1970s–present",
+      "description": "Inflated, rounded, overlapping forms with almost no negative space. A fat cap lays a single fill under a heavy contrasting outline.",
+      "keyTraits": [
+        "Inflated rounds",
+        "Minimal negative space",
+        "Two colors",
+        "Fat cap"
+      ],
+      "anatomy": [
+        "bubble",
+        "outline",
+        "overlap"
+      ],
+      "palette": [
+        "#111111",
+        "#FFFFFF",
+        "#8A8A8A"
+      ],
+      "recommendedCap": {
+        "type": "fat",
+        "sprayRadius": 14,
+        "dripFactor": 0.4,
+        "opacity": 0.95
+      },
+      "archiveRefs": [
+        "graffitipedia",
+        "graffiti-fonts-taxonomy",
+        "dafont"
+      ]
+    },
+    {
+      "id": "hollows",
+      "image": "/art/hollows.svg",
+      "name": "Hollows",
+      "category": "throwup",
+      "difficulty": 1,
+      "origin": "Global",
+      "era": "1980s–present",
+      "description": "A throw-up drawn as outline only, with the wall left to do the work of the fill. Removing one color buys enough time to hit more spots.",
+      "keyTraits": [
+        "Outline only",
+        "Raw wall fill",
+        "Maximum speed",
+        "Single color"
+      ],
+      "anatomy": [
+        "outline",
+        "gap",
+        "counter"
+      ],
+      "palette": [
+        "#111111",
+        "#3A3A3A"
+      ],
+      "recommendedCap": {
+        "type": "skinny",
+        "sprayRadius": 5,
+        "dripFactor": 0.2,
+        "opacity": 0.9
+      },
+      "archiveRefs": [
+        "graffitipedia",
+        "graffiti-fonts-taxonomy"
+      ]
+    },
+    {
+      "id": "stomp-block",
+      "image": "/art/stomp-block.svg",
+      "name": "Stomp / block throwie",
+      "category": "throwup",
+      "difficulty": 2,
+      "origin": "Global",
+      "era": "1990s–present",
+      "description": "A heavier throwie that trades bubbles for squared shoulders and chunky mass. It keeps the two-color logic while reading more like a block letter.",
+      "keyTraits": [
+        "Squared shoulders",
+        "Heavy mass",
+        "Two colors",
+        "Fast build"
+      ],
+      "anatomy": [
+        "shoulder",
+        "bar",
+        "outline"
+      ],
+      "palette": [
+        "#111111",
+        "#FFFFFF",
+        "#6B6B6B"
+      ],
+      "recommendedCap": {
+        "type": "fat",
+        "sprayRadius": 12,
+        "dripFactor": 0.35,
+        "opacity": 0.95
+      },
+      "archiveRefs": [
+        "graffitipedia",
+        "graffiti-fonts-taxonomy"
+      ]
+    },
+    {
+      "id": "one-liner",
+      "image": "/art/one-liner.svg",
+      "name": "One-liner",
+      "category": "throwup",
+      "difficulty": 3,
+      "origin": "Global",
+      "era": "2000s–present",
+      "description": "An entire multi-letter throw-up drawn in a single unbroken stroke. The cap never leaves the wall, so every turn has to be planned before the first mark.",
+      "keyTraits": [
+        "Single stroke",
+        "Planned turns",
+        "Unbroken path",
+        "Continuous pressure"
+      ],
+      "anatomy": [
+        "continuous",
+        "turn",
+        "tie"
+      ],
+      "palette": [
+        "#111111",
+        "#4A4A4A"
+      ],
+      "recommendedCap": {
+        "type": "fat",
+        "sprayRadius": 10,
+        "dripFactor": 0.25,
+        "opacity": 0.9
+      },
+      "archiveRefs": [
+        "graffitipedia",
+        "graffiti-fonts-taxonomy"
+      ]
+    },
+    {
+      "id": "straight-letter",
+      "image": "/art/straight-letter.svg",
+      "name": "Straight letter (simples)",
+      "category": "straight",
+      "difficulty": 3,
+      "origin": "New York subway, USA",
+      "era": "1970s–present",
+      "description": "A clean, readable piece with crisp bars, simple connections, and a restrained drop shadow. It is the form writers use to prove pure letter structure.",
+      "keyTraits": [
+        "Crisp bars",
+        "Readable",
+        "Simple 3D",
+        "Clean connections"
+      ],
+      "anatomy": [
+        "bar",
+        "serif",
+        "shadow",
+        "highlight"
+      ],
+      "palette": [
+        "#111111",
+        "#FFFFFF",
+        "#5C5C5C"
+      ],
+      "recommendedCap": {
+        "type": "skinny",
+        "sprayRadius": 6,
+        "dripFactor": 0.15,
+        "opacity": 0.95
+      },
+      "archiveRefs": [
+        "graffiti-fonts-taxonomy",
+        "graffitipedia",
+        "dafont"
+      ]
+    },
+    {
+      "id": "blockbuster",
+      "image": "/art/blockbuster.svg",
+      "name": "Blockbuster",
+      "category": "straight",
+      "difficulty": 3,
+      "origin": "USA / freight lines",
+      "era": "1980s–present",
+      "description": "Towering rectangular letters built to fill a wall or a freight car from edge to edge. Rollers and wide caps put down more paint per second than detail allows.",
+      "keyTraits": [
+        "Wall-scale",
+        "Roller fill",
+        "Rectangular",
+        "Long-distance legibility"
+      ],
+      "anatomy": [
+        "block",
+        "roller edge",
+        "outline"
+      ],
+      "palette": [
+        "#111111",
+        "#FFFFFF",
+        "#7A7A7A"
+      ],
+      "recommendedCap": {
+        "type": "soft",
+        "sprayRadius": 20,
+        "dripFactor": 0.3,
+        "opacity": 0.95
+      },
+      "archiveRefs": [
+        "art-crimes",
+        "dutch-graffiti-library",
+        "graffiti-fonts-taxonomy"
+      ]
+    },
+    {
+      "id": "old-school",
+      "image": "/art/old-school.svg",
+      "name": "Public / old school",
+      "category": "straight",
+      "difficulty": 3,
+      "origin": "New York subway, USA",
+      "era": "1970s–1980s",
+      "description": "Subway-era lettering with bold outlines, playful tilts, and cloud or polka-dot backgrounds. Pop-art color and character made a train car read from a platform.",
+      "keyTraits": [
+        "Bold outline",
+        "Tilted baseline",
+        "Cloud background",
+        "Pop palette"
+      ],
+      "anatomy": [
+        "cloud",
+        "dot",
+        "outline",
+        "tilt"
+      ],
+      "palette": [
+        "#111111",
+        "#FFFFFF",
+        "#3A3A3A"
+      ],
+      "recommendedCap": {
+        "type": "soft",
+        "sprayRadius": 14,
+        "dripFactor": 0.3,
+        "opacity": 0.95
+      },
+      "archiveRefs": [
+        "art-crimes",
+        "dutch-graffiti-library",
+        "grafflibrary"
+      ]
+    },
+    {
+      "id": "semi-wildstyle",
+      "image": "/art/semi-wildstyle.svg",
+      "name": "Semi-wildstyle",
+      "category": "wildstyle",
+      "difficulty": 4,
+      "origin": "Global",
+      "era": "1980s–present",
+      "description": "Letters bend, overlap, and grow arrows, but a familiar word still resolves. It is the readable edge of the wildstyle spectrum.",
+      "keyTraits": [
+        "Stylized bends",
+        "Arrows and chips",
+        "Partial legibility",
+        "Layered bars"
+      ],
+      "anatomy": [
+        "arrow",
+        "chip",
+        "overlap",
+        "bar"
+      ],
+      "palette": [
+        "#111111",
+        "#FFFFFF",
+        "#454545"
+      ],
+      "recommendedCap": {
+        "type": "skinny",
+        "sprayRadius": 6,
+        "dripFactor": 0.15,
+        "opacity": 0.95
+      },
+      "archiveRefs": [
+        "graffiti-fonts-taxonomy",
+        "graffitipedia",
+        "dutch-graffiti-library"
+      ]
+    },
+    {
+      "id": "full-wildstyle",
+      "image": "/art/full-wildstyle.svg",
+      "name": "Full wildstyle",
+      "category": "wildstyle",
+      "difficulty": 5,
+      "origin": "New York / Europe",
+      "era": "1980s–present",
+      "description": "Letters weave into spikes, loops, and interlocks until the word becomes a puzzle for non-writers. Complexity is the message, not a side effect.",
+      "keyTraits": [
+        "Interlocking loops",
+        "Spikes",
+        "Camouflaged structure",
+        "Near-illegible"
+      ],
+      "anatomy": [
+        "interlock",
+        "spike",
+        "extension",
+        "arrow"
+      ],
+      "palette": [
+        "#111111",
+        "#FFFFFF",
+        "#2E2E2E"
+      ],
+      "recommendedCap": {
+        "type": "skinny",
+        "sprayRadius": 5,
+        "dripFactor": 0.1,
+        "opacity": 0.95
+      },
+      "archiveRefs": [
+        "graffiti-fonts-taxonomy",
+        "dutch-graffiti-library",
+        "art-crimes"
+      ]
+    },
+    {
+      "id": "burner",
+      "image": "/art/burner.svg",
+      "name": "Burner",
+      "category": "wildstyle",
+      "difficulty": 5,
+      "origin": "New York / Europe",
+      "era": "1980s–present",
+      "description": "A piece defined by impact rather than one letter shape: bright or chrome fills, crisp outlines, and enough contrast to burn off the wall.",
+      "keyTraits": [
+        "Chrome or neon fill",
+        "Crisp outline",
+        "High contrast",
+        "Visual impact"
+      ],
+      "anatomy": [
+        "chrome",
+        "highlight",
+        "contrast",
+        "outline"
+      ],
+      "palette": [
+        "#111111",
+        "#FFFFFF",
+        "#6B6B6B"
+      ],
+      "recommendedCap": {
+        "type": "soft",
+        "sprayRadius": 16,
+        "dripFactor": 0.25,
+        "opacity": 0.98
+      },
+      "archiveRefs": [
+        "dutch-graffiti-library",
+        "grafflibrary",
+        "graffitipedia"
+      ]
+    },
+    {
+      "id": "computer-rock",
+      "image": "/art/computer-rock.svg",
+      "name": "Computer rock / mechanical",
+      "category": "wildstyle",
+      "difficulty": 5,
+      "origin": "Europe",
+      "era": "1990s–present",
+      "description": "Letters fractured into geometric plates that read like disassembled machinery or pixel blocks. The grid replaces the curve as the organizing rule.",
+      "keyTraits": [
+        "Fractured plates",
+        "Geometric grid",
+        "Robotic edges",
+        "Fragmented reading"
+      ],
+      "anatomy": [
+        "plate",
+        "grid",
+        "fracture",
+        "pixel"
+      ],
+      "palette": [
+        "#111111",
+        "#FFFFFF",
+        "#3A3A3A"
+      ],
+      "recommendedCap": {
+        "type": "skinny",
+        "sprayRadius": 4,
+        "dripFactor": 0.05,
+        "opacity": 0.95
+      },
+      "archiveRefs": [
+        "graffiti-fonts-taxonomy",
+        "dutch-graffiti-library"
+      ]
+    },
+    {
+      "id": "daim-3d",
+      "image": "/art/daim-3d.svg",
+      "name": "3D / DAIM style",
+      "category": "threeD",
+      "difficulty": 5,
+      "origin": "Germany / Europe",
+      "era": "1990s–present",
+      "description": "Multi-point perspective and soft gradients make letters float as sculpted objects with no black outline. Named for the German writer who pushed the form.",
+      "keyTraits": [
+        "No black outline",
+        "Vanishing points",
+        "Soft gradient",
+        "Sculptural"
+      ],
+      "anatomy": [
+        "extrusion",
+        "vanishing point",
+        "gradient",
+        "highlight"
+      ],
+      "palette": [
+        "#111111",
+        "#FFFFFF",
+        "#5C5C5C"
+      ],
+      "recommendedCap": {
+        "type": "soft",
+        "sprayRadius": 14,
+        "dripFactor": 0.2,
+        "opacity": 0.95
+      },
+      "archiveRefs": [
+        "dutch-graffiti-library",
+        "grafflibrary",
+        "graffitipedia"
+      ]
+    },
+    {
+      "id": "anamorphic",
+      "image": "/art/anamorphic.svg",
+      "name": "Anamorphic / trompe-l'œil",
+      "category": "threeD",
+      "difficulty": 5,
+      "origin": "Global murals",
+      "era": "2000s–present",
+      "description": "Perspective is warped across corners, floors, and multiple walls so one exact viewpoint makes the piece float or sink. The wall is part of the drawing.",
+      "keyTraits": [
+        "Forced perspective",
+        "Corner wrap",
+        "Single viewpoint",
+        "Illusion"
+      ],
+      "anatomy": [
+        "plane",
+        "corner",
+        "perspective",
+        "shadow"
+      ],
+      "palette": [
+        "#111111",
+        "#FFFFFF",
+        "#454545"
+      ],
+      "recommendedCap": {
+        "type": "soft",
+        "sprayRadius": 18,
+        "dripFactor": 0.25,
+        "opacity": 0.95
+      },
+      "archiveRefs": [
+        "dutch-graffiti-library",
+        "grafflibrary"
+      ]
+    },
+    {
+      "id": "chrome",
+      "image": "/art/chrome.svg",
+      "name": "Chrome / silver and black",
+      "category": "threeD",
+      "difficulty": 3,
+      "origin": "Europe / freight writing",
+      "era": "1980s–present",
+      "description": "Metallic silver fill under sharp black outlines with heavy 3D, prized for dark surfaces and night visibility. Speed and shine matter more than subtlety.",
+      "keyTraits": [
+        "Metallic fill",
+        "Black outline",
+        "Heavy 3D",
+        "Night readable"
+      ],
+      "anatomy": [
+        "chrome",
+        "drip",
+        "outline",
+        "3d"
+      ],
+      "palette": [
+        "#111111",
+        "#FFFFFF",
+        "#7A7A7A"
+      ],
+      "recommendedCap": {
+        "type": "fat",
+        "sprayRadius": 16,
+        "dripFactor": 0.45,
+        "opacity": 0.95
+      },
+      "archiveRefs": [
+        "art-crimes",
+        "dutch-graffiti-library",
+        "graffitipedia"
+      ]
+    },
+    {
+      "id": "calligraffiti",
+      "image": "/art/calligraffiti.svg",
+      "name": "Calligraffiti",
+      "category": "hybrid",
+      "difficulty": 4,
+      "origin": "Global / Middle East & Europe",
+      "era": "2000s–present",
+      "description": "Traditional calligraphy — blackletter, Arabic, or brush script — crossed with street tagging and aerosol flare. Discipline in the stroke meets speed in the setting.",
+      "keyTraits": [
+        "Calligraphic stroke",
+        "Script fusion",
+        "Brush control",
+        "Aerosol flare"
+      ],
+      "anatomy": [
+        "stroke",
+        "terminal",
+        "diacritic",
+        "flare"
+      ],
+      "palette": [
+        "#111111",
+        "#3A3A3A",
+        "#7A7A7A"
+      ],
+      "recommendedCap": {
+        "type": "chisel",
+        "sprayRadius": 5,
+        "dripFactor": 0.15,
+        "opacity": 0.92
+      },
+      "archiveRefs": [
+        "handstyler",
+        "graffitipedia"
+      ]
+    },
+    {
+      "id": "anti-style",
+      "image": "/art/anti-style.svg",
+      "name": "Anti-style / ignorant style",
+      "category": "hybrid",
+      "difficulty": 4,
+      "origin": "Central Europe",
+      "era": "2000s–present",
+      "description": "A deliberate rejection of symmetry, clean lines, and correct flow in favor of raw, naive, sketch-like forms. The mistake is the point.",
+      "keyTraits": [
+        "Broken proportion",
+        "Naive line",
+        "Sketch-like",
+        "Deliberate error"
+      ],
+      "anatomy": [
+        "wobble",
+        "mismatch",
+        "raw edge",
+        "drip"
+      ],
+      "palette": [
+        "#111111",
+        "#4A4A4A",
+        "#8A8A8A"
+      ],
+      "recommendedCap": {
+        "type": "soft",
+        "sprayRadius": 10,
+        "dripFactor": 0.5,
+        "opacity": 0.9
+      },
+      "archiveRefs": [
+        "dutch-graffiti-library",
+        "grafflibrary"
+      ]
+    },
+    {
+      "id": "character",
+      "image": "/art/character.svg",
+      "name": "Character & mascot integration",
+      "category": "hybrid",
+      "difficulty": 4,
+      "origin": "Global",
+      "era": "1980s–present",
+      "description": "Lettering paired with B-boy figures, cartoon mascots, spray-can characters, or portraits. The text and the figure share one outline language.",
+      "keyTraits": [
+        "Figure + text",
+        "Shared outline",
+        "Cartoon canon",
+        "Narrative"
+      ],
+      "anatomy": [
+        "mascot",
+        "figure",
+        "speech",
+        "outline"
+      ],
+      "palette": [
+        "#111111",
+        "#FFFFFF",
+        "#2E2E2E"
+      ],
+      "recommendedCap": {
+        "type": "skinny",
+        "sprayRadius": 5,
+        "dripFactor": 0.15,
+        "opacity": 0.95
+      },
+      "archiveRefs": [
+        "dutch-graffiti-library",
+        "art-crimes"
+      ]
+    },
+    {
+      "id": "stencil-wheatpaste",
+      "image": "/art/stencil-wheatpaste.svg",
+      "name": "Stencil & wheatpaste",
+      "category": "hybrid",
+      "difficulty": 3,
+      "origin": "Street art, global",
+      "era": "1980s–present",
+      "description": "Pre-cut templates sprayed in layers or glued paper posters applied with paste. The mark is reproducible rather than freehand, so precision replaces gesture.",
+      "keyTraits": [
+        "Pre-cut template",
+        "Layered spray",
+        "Reproducible",
+        "Paste-up"
+      ],
+      "anatomy": [
+        "stencil layer",
+        "bridge",
+        "paste edge",
+        "registration"
+      ],
+      "palette": [
+        "#111111",
+        "#FFFFFF",
+        "#5C5C5C"
+      ],
+      "recommendedCap": {
+        "type": "soft",
+        "sprayRadius": 12,
+        "dripFactor": 0.2,
+        "opacity": 0.9
+      },
+      "archiveRefs": [
+        "graffitipedia",
+        "grafflibrary"
+      ]
+    }
+  ],
+  "archives": [
+    {
+      "id": "dutch-graffiti-library",
+      "name": "Dutch Graffiti Library",
+      "group": "archives",
+      "kind": "Cultural archive",
+      "description": "Searchable global database preserving historical pieces, sketches, and regional styles.",
+      "covers": [
+        "tag",
+        "throwup",
+        "straight",
+        "wildstyle",
+        "threeD",
+        "hybrid"
+      ]
+    },
+    {
+      "id": "grafflibrary",
+      "name": "Grafflibrary",
+      "group": "archives",
+      "kind": "Print index",
+      "description": "Collaborative index of graffiti magazines and books from the 1980s onward, useful for tracing regional style evolution.",
+      "covers": [
+        "tag",
+        "throwup",
+        "straight",
+        "wildstyle",
+        "threeD",
+        "hybrid"
+      ]
+    },
+    {
+      "id": "art-crimes",
+      "name": "Art Crimes — The Writing on the Wall",
+      "group": "archives",
+      "kind": "Geographic archive",
+      "description": "One of the oldest graffiti archives online, founded in 1994 and organized by city and style.",
+      "covers": [
+        "tag",
+        "throwup",
+        "straight",
+        "wildstyle",
+        "threeD",
+        "hybrid"
+      ]
+    },
+    {
+      "id": "handstyler",
+      "name": "Handstyler",
+      "group": "archives",
+      "kind": "Handstyle archive",
+      "description": "Dedicated archive of tags, calligraphy, and marker handstyles sorted by city, tool, and letter aesthetic.",
+      "covers": [
+        "tag"
+      ]
+    },
+    {
+      "id": "graffiti-fonts-taxonomy",
+      "name": "Graffiti Fonts taxonomy",
+      "group": "taxonomies",
+      "kind": "Style classification",
+      "description": "Classification system from graffiti type designers mapping digital typefaces to authentic style families.",
+      "covers": [
+        "tag",
+        "throwup",
+        "straight",
+        "wildstyle"
+      ]
+    },
+    {
+      "id": "graffitipedia",
+      "name": "Graffitipedia / GraffitiBible",
+      "group": "taxonomies",
+      "kind": "Encyclopedia",
+      "description": "Free encyclopedia of letter anatomy, caps, techniques, and terminology.",
+      "covers": [
+        "tag",
+        "throwup",
+        "straight",
+        "wildstyle",
+        "threeD",
+        "hybrid"
+      ]
+    },
+    {
+      "id": "dafont",
+      "name": "DaFont — Graffiti category",
+      "group": "taxonomies",
+      "kind": "Vector font source",
+      "description": "Downloadable TTF and OTF letterforms for inspecting outlines or tracing into SVG paths. Filter for OFL or free licenses before bundling.",
+      "covers": [
+        "tag",
+        "throwup",
+        "straight",
+        "wildstyle"
+      ]
+    }
+  ]
+}
